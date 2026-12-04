@@ -37,12 +37,15 @@ export function RouletteModal({
 }: RouletteModalProps) {
   const [spinning, setSpinning] = useState(false);
   const [selection, setSelection] = useState<RouletteSelection | null>(null);
-  const [copyState, setCopyState] = useState<'idle' | 'copied' | 'failed'>('idle');
+  const [copyState, setCopyState] = useState<'idle' | 'copied' | 'failed'>(
+    'idle'
+  );
   const [lockedAll, setLockedAll] = useState(false);
 
   const buildRandomCombo = useCallback((): RouletteSelection => {
     const useRoblox =
-      robloxTycoons.length > 0 && (steamGames.length === 0 || Math.random() < 0.34);
+      robloxTycoons.length > 0 &&
+      (steamGames.length === 0 || Math.random() < 0.34);
     const game: RouletteSelection['game'] = useRoblox
       ? { kind: 'roblox', item: pickRandom(robloxTycoons) }
       : { kind: 'steam', item: pickRandom(steamGames) };
@@ -81,7 +84,13 @@ export function RouletteModal({
       setSpinning(false);
       starkSfx.rouletteComplete();
     }, 950);
-  }, [buildRandomCombo, steamGames.length, robloxTycoons.length, aiProjects.length, datePlans.length]);
+  }, [
+    buildRandomCombo,
+    steamGames.length,
+    robloxTycoons.length,
+    aiProjects.length,
+    datePlans.length,
+  ]);
 
   useEffect(() => {
     if (isOpen && !selection) {
@@ -125,7 +134,7 @@ export function RouletteModal({
       id: selection.aiLab.id,
       category: 'ai-lab',
       title: `${selection.aiLab.code}: ${selection.aiLab.title}`,
-      subtitle: `${selection.aiLab.timeEstimate} — ${selection.aiLab.outputArtifact}`,
+      subtitle: `${selection.aiLab.timeEstimate} — ${selection.aiLab.funTwist}`,
       energyPower: selection.aiLab.energyPower,
       url: selection.aiLab.stack[0]?.url,
     };
@@ -134,7 +143,7 @@ export function RouletteModal({
       id: selection.ritual.id,
       category: 'date-plan',
       title: `${selection.ritual.code}: ${selection.ritual.title}`,
-      subtitle: `${selection.ritual.duration} — ${selection.ritual.tagline}`,
+      subtitle: `${selection.ritual.duration} — ${selection.ritual.hook}`,
       energyPower: selection.ritual.energyPower,
       url: selection.ritual.tools?.[0]?.url,
     };
@@ -168,7 +177,7 @@ export function RouletteModal({
         <div className="card-top-row">
           <div>
             <div className="sector-kicker">
-              J.A.R.V.I.S. // RANDOMIZED TRIPLE-PLAY PROTOCOL
+              J.A.R.V.I.S. // RANDOMIZED TRIPLE-PLAY
             </div>
             <h2 id="roulette-modal-title" className="sector-title">
               SPIN THE ARC REACTOR ROULETTE
@@ -185,9 +194,8 @@ export function RouletteModal({
         </div>
 
         <p className="card-subtitle">
-          Can&apos;t decide? J.A.R.V.I.S. pairs one unhinged game anomaly, one
-          niche AI co-build sprint, and one anti-cliché ritual into a single
-          unforgettable night.
+          Can&apos;t pick? J.A.R.V.I.S. pairs one weird game, one easy AI
+          mini-build, and one anti-cliché quest for tonight.
         </p>
 
         {selection && (
@@ -204,14 +212,17 @@ export function RouletteModal({
               </div>
               <div className="card-subtitle" style={{ marginTop: 4 }}>
                 {selection.game.kind === 'steam'
-                  ? `Chaos Rule: ${selection.game.item.dateChallenge}`
+                  ? `Rule: ${selection.game.item.dateChallenge}`
                   : `Banter Rule: ${selection.game.item.banterRule}`}
               </div>
             </div>
 
             <div className={`roulette-slot ${spinning ? 'is-spinning' : ''}`}>
-              <span className="callout-label" style={{ color: 'var(--mint-verified)' }}>
-                SLOT 02 // NICHE AI CO-BUILD SPRINT
+              <span
+                className="callout-label"
+                style={{ color: 'var(--mint-verified)' }}
+              >
+                SLOT 02 // NICHE AI MINI-BUILD
               </span>
               <div className="card-title" style={{ marginTop: 4 }}>
                 {selection.aiLab.code}: {selection.aiLab.title}
@@ -222,14 +233,17 @@ export function RouletteModal({
             </div>
 
             <div className={`roulette-slot ${spinning ? 'is-spinning' : ''}`}>
-              <span className="callout-label" style={{ color: 'var(--gold-bright)' }}>
-                SLOT 03 // HEART PROTOCOL RITUAL
+              <span
+                className="callout-label"
+                style={{ color: 'var(--gold-bright)' }}
+              >
+                SLOT 03 // HEART PROTOCOL QUEST
               </span>
               <div className="card-title" style={{ marginTop: 4 }}>
                 {selection.ritual.code}: {selection.ritual.title}
               </div>
               <div className="card-subtitle" style={{ marginTop: 4 }}>
-                &ldquo;{selection.ritual.jarvisPrompt}&rdquo;
+                {selection.ritual.hook}
               </div>
             </div>
           </div>

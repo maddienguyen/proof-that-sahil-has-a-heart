@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Cpu, ExternalLink, FlaskConical } from 'lucide-react';
+import { Cpu, ExternalLink, Sparkles } from 'lucide-react';
 import type { LoadoutEntry, NicheAiProject } from '../types';
 import { EnergyChip, LockInButton } from './HudCardChrome';
 
@@ -32,7 +32,7 @@ export function NicheAiSection({
       <div className="sector-header is-mint">
         <div>
           <div className="sector-kicker">
-            SECTOR 04 // STARK R&amp;D — SUPER NICHE AI CO-BUILDS
+            SECTOR 04 // STARK R&amp;D — SUPER NICHE AI MINI-BUILDS
           </div>
           <h2 id="heading-ai-projects" className="sector-title">
             <Cpu
@@ -43,12 +43,11 @@ export function NicheAiSection({
                 color: 'var(--mint-verified)',
               }}
             />
-            WEIRDLY DELIGHTFUL 2-PERSON AI EXPERIMENTS
+            7 FUN &amp; WEIRD 2-PERSON AI SPRINTS
           </h2>
           <p className="sector-desc">
-            Zero generic chatbots or PDF wrappers. Build cursed audio duets,
-            latent-space love decoders, custom J.A.R.V.I.S. co-pilots, and
-            inside-joke engines with real open-source stacks.
+            Zero boring chatbots or jargon — pick one mini-build, split the two
+            simple jobs, and make something hilarious together in one evening.
           </p>
         </div>
 
@@ -75,7 +74,7 @@ export function NicheAiSection({
             id: proj.id,
             category: 'ai-lab',
             title: `${proj.code}: ${proj.title}`,
-            subtitle: `${proj.timeEstimate} (${proj.difficulty}) — Artifact: ${proj.outputArtifact}`,
+            subtitle: `${proj.timeEstimate} (${proj.difficulty}) — ${proj.funTwist}`,
             energyPower: proj.energyPower,
             url: proj.stack[0]?.url,
           };
@@ -120,34 +119,29 @@ export function NicheAiSection({
 
               <div className="role-split-grid">
                 <div className="role-box">
-                  <span className="role-box-label">PARTNER A ROLE</span>
+                  <span className="role-box-label">YOUR JOB</span>
                   {proj.p1Role}
                 </div>
                 <div className="role-box is-sahil">
-                  <span className="role-box-label">SAHIL ROLE</span>
+                  <span className="role-box-label">SAHIL&apos;S JOB</span>
                   {proj.p2Role}
                 </div>
               </div>
 
               <div className="callout-box is-crimson">
                 <span className="callout-label">
-                  <FlaskConical
+                  <Sparkles
                     size={11}
                     style={{ verticalAlign: 'text-bottom', marginRight: 5 }}
                   />
-                  CHAOS MODE ESCALATION
+                  FUN TWIST
                 </span>
-                {proj.chaosMode}
-              </div>
-
-              <div className="callout-box">
-                <span className="callout-label">ARTIFACT GENERATED</span>
-                {proj.outputArtifact}
+                {proj.funTwist}
               </div>
 
               <div className="card-footer-actions">
                 <span className="card-meta-note">
-                  EST. SPRINT: {proj.timeEstimate}
+                  TIME: {proj.timeEstimate}
                 </span>
                 <LockInButton
                   entry={loadoutEntry}

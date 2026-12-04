@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { ChevronDown, ChevronUp, HeartPulse, Sparkles } from 'lucide-react';
+import { HeartPulse, Trophy } from 'lucide-react';
 import type { DatePlanMission, LoadoutEntry } from '../types';
 import {
   EnergyChip,
@@ -16,9 +16,9 @@ interface HeartProtocolSectionProps {
 const PHASE_FILTERS = [
   { id: 'ALL', label: 'ALL PHASES' },
   { id: 'PHASE 01', label: '01 RECON' },
-  { id: 'PHASE 02', label: '02 ARCHIVES' },
-  { id: 'PHASE 03', label: '03 PERFORMANCE' },
-  { id: 'PHASE 04', label: '04+ HYBRID ARCS' },
+  { id: 'PHASE 02', label: '02 DIGS' },
+  { id: 'PHASE 03', label: '03 CHAOS' },
+  { id: 'PHASE 04', label: '04+ HYBRID' },
 ];
 
 export function HeartProtocolSection({
@@ -27,23 +27,11 @@ export function HeartProtocolSection({
   onToggleLock,
 }: HeartProtocolSectionProps) {
   const [phaseFilter, setPhaseFilter] = useState<string>('ALL');
-  const [expandedIds, setExpandedIds] = useState<Set<string>>(
-    () => new Set(missions.slice(0, 2).map((m) => m.id))
-  );
 
   const filteredMissions = useMemo(() => {
     if (phaseFilter === 'ALL') return missions;
     return missions.filter((m) => m.phase.startsWith(phaseFilter));
   }, [missions, phaseFilter]);
-
-  const toggleExpand = (id: string) => {
-    setExpandedIds((prev) => {
-      const next = new Set(prev);
-      if (next.has(id)) next.delete(id);
-      else next.add(id);
-      return next;
-    });
-  };
 
   return (
     <section
@@ -65,14 +53,18 @@ export function HeartProtocolSection({
                 color: 'var(--crimson-bright)',
               }}
             />
-            ANTI-CLICHÉ IRON MAN DATE MISSIONS
+            10 FAST-START ANTI-CLICHÉ DATE QUESTS
           </h2>
           <p className="sector-desc">
-            Engineered as an escalating Tony Stark workshop sequence — asymmetric
-            two-player roles, live artifacts, and zero tired long-distance tropes.
+            Zero boring Zoom routines — pick any 45-minute quest, follow three
+            quick steps, and start playing in under five minutes.
           </p>
         </div>
-        <div className="filter-bar" role="group" aria-label="Filter Heart Protocol phases">
+        <div
+          className="filter-bar"
+          role="group"
+          aria-label="Filter Heart Protocol phases"
+        >
           {PHASE_FILTERS.map((pf) => (
             <button
               key={pf.id}
@@ -89,12 +81,11 @@ export function HeartProtocolSection({
       <div className="cards-grid-2">
         {filteredMissions.map((mission) => {
           const isLocked = lockedIds.has(mission.id);
-          const isExpanded = expandedIds.has(mission.id);
           const loadoutEntry: LoadoutEntry = {
             id: mission.id,
             category: 'date-plan',
             title: `${mission.code}: ${mission.title}`,
-            subtitle: `${mission.duration} — ${mission.tagline}`,
+            subtitle: `${mission.duration} — ${mission.hook}`,
             energyPower: mission.energyPower,
             url: mission.tools?.[0]?.url,
           };
@@ -118,56 +109,26 @@ export function HeartProtocolSection({
               <div>
                 <h3 className="card-title">{mission.title}</h3>
                 <p className="card-subtitle" style={{ marginTop: 4 }}>
-                  {mission.tagline}
+                  {mission.hook}
                 </p>
               </div>
 
-              <div className="callout-box is-crimson">
-                <span className="callout-label">ANTI-CLICHÉ OVERRIDE</span>
-                {mission.antiClicheNote}
-              </div>
+              <ol className="steps-list">
+                {mission.steps.map((step, i) => (
+                  <li key={i}>{step}</li>
+                ))}
+              </ol>
 
-              <div className="role-split-grid">
-                <div className="role-box">
-                  <span className="role-box-label">PARTNER A // ARCHITECT</span>
-                  {mission.p1Role}
-                </div>
-                <div className="role-box is-sahil">
-                  <span className="role-box-label">PARTNER B // SAHIL</span>
-                  {mission.p2Role}
-                </div>
-              </div>
-
-              <div className="callout-box">
+              <div className="callout-box is-gold">
                 <span className="callout-label">
-                  <Sparkles
+                  <Trophy
                     size={11}
                     style={{ verticalAlign: 'text-bottom', marginRight: 5 }}
                   />
-                  J.A.R.V.I.S. VOICE OPENER
+                  WIN CONDITION
                 </span>
-                <em>&ldquo;{mission.jarvisPrompt}&rdquo;</em>
+                {mission.winCondition}
               </div>
-
-              {isExpanded && (
-                <div>
-                  <div
-                    style={{
-                      fontFamily: 'var(--font-pixel)',
-                      fontSize: 10,
-                      color: 'var(--cyan-reactor)',
-                      marginBottom: 8,
-                    }}
-                  >
-                    MISSION EXECUTION SEQUENCE
-                  </div>
-                  <ol className="steps-list">
-                    {mission.steps.map((step, i) => (
-                      <li key={i}>{step}</li>
-                    ))}
-                  </ol>
-                </div>
-              )}
 
               {mission.tools && mission.tools.length > 0 && (
                 <div className="stack-chips">
@@ -182,24 +143,7 @@ export function HeartProtocolSection({
               )}
 
               <div className="card-footer-actions">
-                <button
-                  type="button"
-                  className="hud-btn"
-                  onClick={() => toggleExpand(mission.id)}
-                >
-                  {isExpanded ? (
-                    <>
-                      <ChevronUp size={14} />
-                      <span>HIDE STEPS</span>
-                    </>
-                  ) : (
-                    <>
-                      <ChevronDown size={14} />
-                      <span>RUNBOOK ({mission.steps.length})</span>
-                    </>
-                  )}
-                </button>
-
+                <span className="card-meta-note">READY IN &lt; 5 MIN</span>
                 <LockInButton
                   entry={loadoutEntry}
                   isLocked={isLocked}

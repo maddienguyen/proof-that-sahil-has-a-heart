@@ -44,7 +44,7 @@ export function SteamGamesSection({
       <div className="sector-header">
         <div>
           <div className="sector-kicker">
-            SECTOR 02 // WEIRDEST HIGH-RATED FREE STEAM LAB
+            SECTOR 02 // 10 WEIRDEST FREE STEAM PICKS
           </div>
           <h2 id="heading-steam-games" className="sector-title">
             <Gamepad2
@@ -55,12 +55,11 @@ export function SteamGamesSection({
                 color: 'var(--cyan-reactor)',
               }}
             />
-            100% FREE CULT-CLASSIC STEAM ANOMALIES
+            10 NICHE HIGH-RATED FREE STEAM GAMES
           </h2>
           <p className="sector-desc">
-            Verified free, overwhelmingly/very positive on Steam, and deeply
-            unhinged — split between native online co-op and hilarious live
-            screenshare co-pilot backseat runs.
+            Five true online co-op games plus five hilarious screenshare backseat
+            runs — all 100% free and genuinely strange.
           </p>
         </div>
 
@@ -83,10 +82,10 @@ export function SteamGamesSection({
           ))}
           <button
             type="button"
-            className={`filter-pill ${minChaos >= 4 ? 'is-active' : ''}`}
-            onClick={() => setMinChaos((c) => (c >= 4 ? 1 : 4))}
+            className={`filter-pill ${minChaos >= 5 ? 'is-active' : ''}`}
+            onClick={() => setMinChaos((c) => (c >= 5 ? 1 : 5))}
           >
-            CHAOS 4+ ONLY
+            MAX CHAOS (5/5)
           </button>
         </div>
       </div>
@@ -152,15 +151,10 @@ export function SteamGamesSection({
                 <EnergyChip power={game.energyPower} />
               </div>
 
-              <div className="callout-box">
-                <span className="callout-label">WHY IT&apos;S CERTIFIED WEIRD</span>
-                {game.whyWeird}
-              </div>
+              <p className="card-subtitle">{game.whyWeird}</p>
 
               <div className="callout-box is-gold">
-                <span className="callout-label">
-                  DATE NIGHT CHAOS CHALLENGE
-                </span>
+                <span className="callout-label">DATE CHAOS RULE</span>
                 {game.dateChallenge}
               </div>
 

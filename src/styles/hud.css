@@ -76,6 +76,24 @@ button {
   transform: scale(1.015);
 }
 
+.jar-heart-glow {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  width: min(21vw, 240px);
+  height: min(21vw, 240px);
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(103, 232, 249, 0.28) 0%,
+    rgba(34, 211, 238, 0.12) 45%,
+    transparent 72%
+  );
+  pointer-events: none;
+  animation: jar-heart-pulse 3.2s ease-in-out infinite;
+}
+
 .jar-vignette {
   position: absolute;
   inset: 0;
@@ -147,12 +165,10 @@ button {
   font-size: 12px;
   letter-spacing: 0.08em;
   color: var(--cyan-bright);
-  background: rgba(5, 10, 22, 0.86);
+  background: rgba(5, 10, 22, 0.88);
   border: 1px solid var(--cyan-reactor);
   clip-path: var(--chamfer-sm);
-  box-shadow: var(--shadow-reactor);
   backdrop-filter: blur(10px);
-  animation: pulse-cyan 2.4s infinite;
 }
 
 .showcase-caption-float {
@@ -245,7 +261,6 @@ button {
   width: 7px;
   height: 7px;
   background: var(--cyan-reactor);
-  box-shadow: 0 0 8px var(--cyan-reactor);
   display: inline-block;
   animation: blink-led 1.8s infinite;
 }
@@ -288,19 +303,17 @@ button {
   height: 14px;
   background: rgba(148, 163, 184, 0.16);
   border: 1px solid rgba(148, 163, 184, 0.2);
-  transition: background 0.25s ease, box-shadow 0.25s ease;
+  transition: background 0.25s ease;
 }
 
 .reactor-cell.is-lit {
   background: var(--cyan-reactor);
   border-color: var(--cyan-bright);
-  box-shadow: 0 0 8px rgba(34, 211, 238, 0.6);
 }
 
 .reactor-cell.is-overdrive {
   background: var(--gold-bright);
   border-color: #fef08a;
-  box-shadow: 0 0 10px rgba(251, 191, 36, 0.8);
 }
 
 .reactor-pct {
@@ -349,10 +362,9 @@ button {
 }
 
 .hud-btn-primary {
-  background: linear-gradient(135deg, rgba(185, 28, 28, 0.9), rgba(220, 38, 38, 0.85));
+  background: linear-gradient(135deg, rgba(185, 28, 28, 0.92), rgba(220, 38, 38, 0.88));
   border-color: rgba(251, 191, 36, 0.65);
   color: #fff7ed;
-  box-shadow: var(--shadow-crimson);
 }
 
 .hud-btn-primary:hover {
@@ -371,7 +383,6 @@ button {
   background: rgba(245, 158, 11, 0.28);
   border-color: #fde68a;
   color: #fef3c7;
-  box-shadow: var(--shadow-gold);
 }
 
 .hud-btn-cyan {
@@ -382,7 +393,6 @@ button {
 
 .hud-btn-cyan:hover {
   background: rgba(34, 211, 238, 0.26);
-  box-shadow: var(--shadow-reactor);
 }
 
 .hud-btn.is-active {
@@ -411,7 +421,6 @@ button {
   backdrop-filter: blur(12px);
   clip-path: var(--chamfer-md);
   padding: 20px;
-  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
 }
 
 .stark-panel::before {
@@ -451,7 +460,6 @@ button {
   line-height: 1.18;
   letter-spacing: 0.03em;
   color: #ffffff;
-  text-shadow: 0 0 18px rgba(34, 211, 238, 0.35);
 }
 
 .hero-title .accent-cyan {
@@ -587,11 +595,11 @@ button {
 .portal-bottom-pill:hover {
   background: rgba(34, 211, 238, 0.22);
   border-color: var(--cyan-bright);
-  box-shadow: var(--shadow-reactor);
 }
 
 .mobile-jar-frame {
   display: none;
+  position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
   overflow: hidden;
@@ -599,6 +607,24 @@ button {
   background: #03060e;
   clip-path: var(--chamfer-sm);
   margin: 10px 0;
+}
+
+.mobile-jar-frame::after {
+  content: '';
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  width: 84px;
+  height: 84px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(103, 232, 249, 0.28) 0%,
+    rgba(34, 211, 238, 0.1) 48%,
+    transparent 74%
+  );
+  pointer-events: none;
 }
 
 .mobile-jar-img {
@@ -729,7 +755,6 @@ button {
   color: #031018;
   background: linear-gradient(135deg, var(--cyan-reactor), #67e8f9);
   border-color: #cffafe;
-  box-shadow: var(--shadow-reactor);
 }
 
 .dock-tab-count {
@@ -837,37 +862,34 @@ button {
 
 .dossier-card {
   position: relative;
-  background: rgba(7, 12, 26, 0.84);
+  background: rgba(7, 12, 26, 0.86);
   border: 1px solid rgba(34, 211, 238, 0.24);
   clip-path: var(--chamfer-md);
   padding: 20px;
   backdrop-filter: blur(12px);
   display: flex;
   flex-direction: column;
-  gap: 13px;
-  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  gap: 12px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
   min-width: 0;
 }
 
 .dossier-card:hover {
   border-color: rgba(34, 211, 238, 0.58);
-  box-shadow: 0 10px 36px rgba(0, 0, 0, 0.5), 0 0 22px rgba(34, 211, 238, 0.12);
   transform: translateY(-2px);
 }
 
 .dossier-card.is-locked {
   border-color: var(--mint-verified);
-  box-shadow: 0 0 22px rgba(52, 211, 153, 0.18);
 }
 
 .dossier-card.is-champion {
   border: 1px solid rgba(251, 191, 36, 0.65);
   background: linear-gradient(
     145deg,
-    rgba(20, 16, 10, 0.9),
-    rgba(7, 13, 28, 0.9)
+    rgba(20, 16, 10, 0.92),
+    rgba(7, 13, 28, 0.92)
   );
-  box-shadow: var(--shadow-gold);
 }
 
 .card-top-row {
@@ -960,7 +982,6 @@ button {
 .chaos-pip.is-on {
   background: var(--gold-bright);
   border-color: #fef08a;
-  box-shadow: 0 0 6px rgba(251, 191, 36, 0.65);
 }
 
 .callout-box {
@@ -1102,7 +1123,6 @@ button {
   border: 1px solid var(--cyan-reactor);
   clip-path: var(--chamfer-lg);
   padding: 24px;
-  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.8), var(--shadow-reactor);
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -1129,7 +1149,6 @@ button {
   display: flex;
   flex-direction: column;
   gap: 16px;
-  box-shadow: -18px 0 60px rgba(0, 0, 0, 0.75);
 }
 
 .roulette-slot {
@@ -1197,12 +1216,14 @@ button {
   }
 }
 
-@keyframes pulse-cyan {
+@keyframes jar-heart-pulse {
   0%, 100% {
-    box-shadow: 0 0 14px rgba(34, 211, 238, 0.28);
+    opacity: 0.72;
+    transform: translate(-50%, -50%) scale(0.96);
   }
   50% {
-    box-shadow: 0 0 26px rgba(34, 211, 238, 0.6);
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.05);
   }
 }
 
@@ -1266,6 +1287,10 @@ button {
 
   .mobile-jar-frame {
     display: block;
+  }
+
+  .jar-backdrop-layer:not(.is-showcase) .jar-heart-glow {
+    display: none;
   }
 
   .jar-backdrop-layer.is-showcase .jar-backdrop-img {

@@ -54,14 +54,14 @@ export function HeroStage({
       id: 'date-plan',
       code: 'SECTOR 01',
       name: 'HEART PROTOCOL PLAN',
-      countLabel: `${counts.datePlans} PHASES`,
+      countLabel: `${counts.datePlans} QUESTS`,
       icon: <HeartPulse size={15} />,
     },
     {
       id: 'steam-games',
       code: 'SECTOR 02',
       name: 'WEIRD FREE STEAM',
-      countLabel: `${counts.steamGames} TITLES`,
+      countLabel: `${counts.steamGames} GAMES`,
       icon: <Gamepad2 size={15} />,
     },
     {
@@ -74,7 +74,7 @@ export function HeroStage({
     {
       id: 'ai-projects',
       code: 'SECTOR 04',
-      name: 'NICHE AI CO-BUILDS',
+      name: 'NICHE AI MINI-BUILDS',
       countLabel: `${counts.aiProjects} LABS`,
       icon: <Cpu size={15} />,
     },
@@ -93,9 +93,9 @@ export function HeroStage({
           <span className="accent-cyan">HEART</span>
         </h1>
         <p className="hero-lead">
-          For a long-distance duo who already beat every normal digital date.
-          Zero filler — just bizarre high-rated free Steam co-op, 2-player
-          Roblox tycoon chaos, niche AI co-builds, and unhinged Mark I rituals.
+          Built for a long-distance duo who already beat every normal online
+          date. Zero filler — just 10 weird free Steam games, 2-player Roblox
+          tycoons, simple AI mini-builds, and quick Iron Man date quests.
         </p>
 
         <div className="anti-cliche-strip">
@@ -125,18 +125,12 @@ export function HeroStage({
             onClick={() => onJumpSection('date-plan')}
           >
             <ChevronRight size={15} />
-            <span>INITIATE HEART PROTOCOL</span>
+            <span>START A QUICK QUEST</span>
           </button>
-          <button
-            type="button"
-            className="hud-btn"
-            onClick={onCopyBrief}
-          >
+          <button type="button" className="hud-btn" onClick={onCopyBrief}>
             {copiedBrief ? <Check size={15} /> : <Copy size={15} />}
             <span>
-              {copiedBrief
-                ? 'COPIED MISSION BRIEF!'
-                : 'COPY BRIEF FOR SAHIL'}
+              {copiedBrief ? 'COPIED MISSION BRIEF!' : 'COPY BRIEF FOR SAHIL'}
             </span>
           </button>
         </div>
@@ -174,9 +168,7 @@ export function HeroStage({
 
       {/* RIGHT STARK WING */}
       <aside className="stark-panel">
-        <span className="panel-header-tag">
-          TACTICAL SECTOR MATRIX
-        </span>
+        <span className="panel-header-tag">TACTICAL SECTOR MATRIX</span>
         <div className="sector-matrix-list">
           {sectors.map((sec) => (
             <button

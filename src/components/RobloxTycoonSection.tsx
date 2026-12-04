@@ -79,17 +79,17 @@ export function RobloxTycoonSection({
 
         <div className="role-split-grid">
           <div className="role-box">
-            <span className="role-box-label">PLAYER 1 // ARCHITECT</span>
+            <span className="role-box-label">PLAYER 1</span>
             {tycoon.p1Role}
           </div>
           <div className="role-box is-sahil">
-            <span className="role-box-label">PLAYER 2 // SAHIL</span>
+            <span className="role-box-label">SAHIL (PLAYER 2)</span>
             {tycoon.p2Role}
           </div>
         </div>
 
         <div className="callout-box is-gold">
-          <span className="callout-label">DATE NIGHT BANTER RULE</span>
+          <span className="callout-label">BANTER RULE</span>
           {tycoon.banterRule}
         </div>
 
@@ -97,7 +97,7 @@ export function RobloxTycoonSection({
           <ExternalTargetLink
             href={tycoon.robloxUrl}
             label={
-              tycoon.isSearchFallbackUrl ? 'FIND ON ROBLOX' : 'LAUNCH ROBLOX'
+              tycoon.isSearchFallbackUrl ? 'FIND ON ROBLOX' : 'PLAY ON ROBLOX'
             }
             variant={isHeroChampion ? 'gold' : 'default'}
           />
@@ -131,11 +131,11 @@ export function RobloxTycoonSection({
                 color: 'var(--gold-bright)',
               }}
             />
-            CHAMPION 2-PLAYER TYCOON + CURATED RUNNER-UPS
+            #1 CHAMPION TYCOON + 4 CURATED RUNNER-UPS
           </h2>
           <p className="sector-desc">
-            Real joint-base 2-player tycoons built for live role division,
-            accidental laser-door betrayal, and competitive dropper optimization.
+            Real joint-base 2-player Roblox tycoons with split jobs, secret
+            upgrades, and chaotic banter rules.
           </p>
         </div>
         <span className="hud-badge badge-gold">

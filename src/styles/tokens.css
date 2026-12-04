@@ -1,28 +1,28 @@
 :root {
   /* Core Stark Obsidian Palette */
   --bg-void: #040710;
-  --bg-panel: rgba(7, 12, 24, 0.78);
+  --bg-panel: rgba(7, 12, 24, 0.82);
   --bg-panel-solid: #080f1f;
-  --bg-panel-elevated: rgba(12, 20, 38, 0.88);
-  --bg-panel-hover: rgba(18, 30, 56, 0.92);
+  --bg-panel-elevated: rgba(12, 20, 38, 0.9);
+  --bg-panel-hover: rgba(18, 30, 56, 0.94);
 
   /* Iron Man Mark III + Arc Reactor Accents */
   --cyan-reactor: #22d3ee;
   --cyan-glow: #38bdf8;
   --cyan-bright: #a5f3fc;
-  --cyan-dim: rgba(34, 211, 238, 0.16);
+  --cyan-dim: rgba(34, 211, 238, 0.14);
   --cyan-border: rgba(34, 211, 238, 0.42);
 
   --crimson-mark: #dc2626;
   --crimson-bright: #ef4444;
-  --crimson-dim: rgba(220, 38, 38, 0.18);
+  --crimson-dim: rgba(220, 38, 38, 0.16);
 
   --gold-stark: #f59e0b;
   --gold-bright: #fbbf24;
-  --gold-dim: rgba(245, 158, 11, 0.18);
+  --gold-dim: rgba(245, 158, 11, 0.16);
 
   --mint-verified: #34d399;
-  --mint-dim: rgba(52, 211, 153, 0.16);
+  --mint-dim: rgba(52, 211, 153, 0.14);
 
   /* Text Hierarchy */
   --text-primary: #f1f5f9;
@@ -61,8 +61,4 @@
     0 100%,
     0 20px
   );
-
-  --shadow-reactor: 0 0 28px rgba(34, 211, 238, 0.22);
-  --shadow-gold: 0 0 24px rgba(245, 158, 11, 0.22);
-  --shadow-crimson: 0 0 24px rgba(239, 68, 68, 0.24);
 }

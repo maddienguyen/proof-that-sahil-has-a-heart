@@ -12,14 +12,11 @@ export interface DatePlanMission {
   code: string;
   phase: string;
   title: string;
-  tagline: string;
+  hook: string;
   duration: string;
   energyPower: number;
-  antiClicheNote: string;
-  p1Role: string;
-  p2Role: string;
   steps: string[];
-  jarvisPrompt: string;
+  winCondition: string;
   tools?: { label: string; url: string }[];
 }
 
@@ -72,8 +69,7 @@ export interface NicheAiProject {
   stack: AiStackLink[];
   p1Role: string;
   p2Role: string;
-  chaosMode: string;
-  outputArtifact: string;
+  funTwist: string;
   energyPower: number;
 }
 

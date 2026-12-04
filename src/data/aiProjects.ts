@@ -4,139 +4,127 @@ export const NICHE_AI_PROJECTS: NicheAiProject[] = [
   {
     id: 'ai-mk-9-jarvis-copilot',
     code: 'MK-IX',
-    title: 'J.A.R.V.I.S. Inside-Joke Voice & Sarcasm Co-Pilot',
-    hook: 'Clone each other’s deadpan voices from 10-second clips and trigger live Stark telemetry roasts & fake Palladium alerts during Discord calls.',
+    title: 'Inside-Joke Voice Butler',
+    hook: 'Record three quick 10-second voice notes of yourselves and turn them into a sarcastic Stark AI butler who knows your inside jokes. Hit a button on Discord calls to make it roast Sahil, fire fake suit alerts, or announce dramatic entrances in your own voices.',
     category: 'Voice / Co-Pilot',
-    timeEstimate: '2.5–3 hr date sprint',
+    timeEstimate: '2–3 hr sprint',
     difficulty: 'Weekend Hack',
     stack: [
       { name: 'Chatterbox TTS', url: 'https://github.com/resemble-ai/chatterbox' },
       { name: 'Kokoro-82M', url: 'https://github.com/hexgrad/kokoro' },
       { name: 'Ollama', url: 'https://github.com/ollama/ollama' },
-      { name: 'Pydantic AI', url: 'https://github.com/pydantic/pydantic-ai' },
-      { name: 'FastRTC', url: 'https://github.com/gradio-app/fastrtc' },
       { name: 'Gradio', url: 'https://github.com/gradio-app/gradio' },
+      { name: 'FastRTC', url: 'https://github.com/gradio-app/fastrtc' },
+      { name: 'whisper.cpp', url: 'https://github.com/ggml-org/whisper.cpp' },
     ],
     p1Role:
-      'Authors the secret "Inside-Joke & Banned Cliché Dictionary" prompts and wires the Gradio + FastRTC live soundboard.',
+      'Write the secret list of inside jokes and banned clichés, then set up the one-click Gradio soundboard buttons for your call.',
     p2Role:
-      'Sahil records three 10–15s reference clips (deadpan butler, whisper, panicked engineer) and builds the Ollama + Pydantic AI trigger engine.',
-    chaosMode:
-      'Pipe live mic audio via whisper.cpp (github.com/ggml-org/whisper.cpp) so J.A.R.V.I.S. eavesdrops for "I’m fine" or "one more round" and interrupts uninvited.',
-    outputArtifact:
-      'A real-time WebRTC Stark AI soundboard speaking in your voices with structured roast & exaggeration telemetry.',
+      'Record three goofy voice clips (deadpan butler, dramatic whisper, panicked engineer) and connect the local AI text brain with Ollama.',
+    funTwist:
+      'Hook up whisper.cpp so the AI eavesdrops and interrupts uninvited whenever someone says "I’m fine" or "just one more round."',
     energyPower: 25,
   },
   {
     id: 'ai-mk-10-heart-telemetry',
     code: 'MK-X',
-    title: 'HEART-TELEMETRY: "Is Sahil Actually Awake?" Shader Oracle',
-    hook: 'Replace sleepy video calls with a live WebGL Arc Reactor shader driven by vocal pitch, Meyda audio energy, MediaPipe blinks, and SpeechBrain emotion scores.',
-    category: 'Audio / Shader',
-    timeEstimate: '2–3 hr date sprint',
+    title: '"Is Sahil Awake?" Glowing Mood Ring',
+    hook: 'Build a glowing pixel Arc Reactor on your screen that listens to your call and watches your webcam live. When Sahil laughs or gets hype, the core spins electric cyan; if he zones out or gets sleepy, it flashes warning red like a suit malfunction.',
+    category: 'Audio / Visual',
+    timeEstimate: '2–3 hr sprint',
     difficulty: 'Unhinged Lab',
     stack: [
-      { name: 'SpeechBrain SER', url: 'https://github.com/speechbrain/speechbrain' },
       { name: 'MediaPipe', url: 'https://github.com/google-ai-edge/mediapipe' },
-      { name: 'Meyda Audio', url: 'https://github.com/meyda/meyda' },
+      { name: 'SpeechBrain', url: 'https://github.com/speechbrain/speechbrain' },
       { name: 'Hydra Synth', url: 'https://github.com/hydra-synth/hydra' },
+      { name: 'Meyda', url: 'https://github.com/meyda/meyda' },
       { name: 'glslCanvas', url: 'https://github.com/patriciogonzalezvivo/glslCanvas' },
     ],
     p1Role:
-      'Live-codes the Arc Reactor GLSL / Hydra pixel shader so plasma RPM, cyan-to-crimson flares, and glitch pulses react to Sahil’s emotion scores.',
+      'Customize the glowing Arc Reactor colors and pulse animations in Hydra so they react live to Sahil’s voice and mood.',
     p2Role:
-      'Sahil builds the browser telemetry stream using Meyda (RMS + spectral centroid) and MediaPipe Face Mesh (blink duration & head droop angle).',
-    chaosMode:
-      'Trigger a "CRITICAL CORE SILENCE // SUSPECTED NAP" red strobe alarm after 20s of silence until Sahil executes a MediaPipe double-eyebrow-raise override.',
-    outputArtifact:
-      'Live browser-based Proof-of-Pulse Arc Reactor visualizer synced to real voice cadence and micro-expressions.',
+      'Connect the browser mic and webcam trackers so they quietly spot voice volume, smiles, and slow blinks.',
+    funTwist:
+      'Add a 20-second quiet-room alarm that strobes the screen red until Sahil raises both eyebrows at the camera to prove he’s awake.',
     energyPower: 30,
   },
   {
     id: 'ai-mk-11-stark-lore-dm',
     code: 'MK-XI',
-    title: 'STARK-LORE: Unhinged Relationship Chaos Dungeon Master',
-    hook: 'A schema-enforced AI Game Master grounded in your inside jokes, travel disasters, and weird Steam game bosses that mutates a persistent JSON inventory.',
-    category: 'Memory / Narrative',
-    timeEstimate: '2 hr date sprint',
+    title: 'Inside-Joke Chaos Dungeon Master',
+    hook: 'Make a chaotic AI storyteller that runs a custom choose-your-own-adventure packed with your real memories, pets, weird trips, and inside jokes. It tracks your suit health, petty points, and silly backpack items so your terrible choices stick.',
+    category: 'Story / Game',
+    timeEstimate: '2 hr sprint',
     difficulty: 'Plug & Play',
     stack: [
-      { name: 'Pydantic AI', url: 'https://github.com/pydantic/pydantic-ai' },
-      { name: 'Ollama', url: 'https://github.com/ollama/ollama' },
       { name: 'SillyTavern', url: 'https://github.com/SillyTavern/SillyTavern' },
-      { name: 'FLUX.1 [schnell]', url: 'https://huggingface.co/black-forest-labs/FLUX.1-schnell' },
+      { name: 'Ollama', url: 'https://github.com/ollama/ollama' },
+      { name: 'Pydantic AI', url: 'https://github.com/pydantic/pydantic-ai' },
+      { name: 'FLUX.1 schnell', url: 'https://huggingface.co/black-forest-labs/FLUX.1-schnell' },
       { name: 'Diffusers', url: 'https://github.com/huggingface/diffusers' },
     ],
     p1Role:
-      'Writes the SillyTavern WorldInfo "Relationship Lorebook" — turning inside jokes into cursed relics and exaggeration-fueled NPCs.',
+      'Fill out the SillyTavern "Duo Lorebook" turning your favorite inside jokes into magical relics and pets into dramatic sidekicks.',
     p2Role:
-      'Sahil defines the Pydantic CampaignState & InventoryUpdate schemas (Suit Integrity %, Petty Points, Gas Station Artifact slots).',
-    chaosMode:
-      'Pipe every boss encounter summary straight into FLUX.1 [schnell] to mint a 16-bit pixel trading card of your party’s disaster in under 3 seconds.',
-    outputArtifact:
-      'Playable persistent relationship RPG engine + exportable Stark Field Incident JSON & scene trading cards.',
+      'Set up the local AI brain and a simple scoreboard that tracks your suit health, points, and shared inventory items.',
+    funTwist:
+      'Let FLUX.1 schnell draw an instant cursed 16-bit trading card whenever one of you triggers a major disaster.',
     energyPower: 25,
   },
   {
     id: 'ai-mk-12-dream-telephone',
     code: 'MK-XII',
-    title: 'DREAM-TELEPHONE: Adversarial Latent-Space Prompt Relay',
-    hook: 'Gartic Phone hijacked by diffusion models — Partner A encodes a real memory into 4 cryptic words, Partner B sees ONLY the image and steers via stick-figure ControlNet lines.',
-    category: 'Diffusion / Game',
-    timeEstimate: '2–2.5 hr date sprint',
+    title: 'AI Picture Telephone',
+    hook: 'Play broken telephone using an AI picture maker instead of a sketchbook. You type a secret inside memory to spawn an image; Sahil sees only that picture — never your prompt — and steers the next image using rough stick-figure doodles or mood words.',
+    category: 'Picture / Game',
+    timeEstimate: '2–2.5 hr sprint',
     difficulty: 'Unhinged Lab',
     stack: [
       { name: 'ComfyUI', url: 'https://github.com/comfyanonymous/ComfyUI' },
       { name: 'StreamDiffusion', url: 'https://github.com/mit-han-lab/streamdiffusion' },
+      { name: 'FLUX.1 schnell', url: 'https://huggingface.co/black-forest-labs/FLUX.1-schnell' },
       { name: 'Google SigLIP', url: 'https://huggingface.co/google/siglip-base-patch16-384' },
-      { name: 'FLUX.1 [schnell]', url: 'https://huggingface.co/black-forest-labs/FLUX.1-schnell' },
-      { name: 'AI Toolkit LoRA', url: 'https://github.com/ostris/ai-toolkit' },
-      { name: 'Transformers', url: 'https://github.com/huggingface/transformers' },
-      { name: 'huggingface.js', url: 'https://github.com/huggingface/huggingface.js' },
+      { name: 'AI Toolkit', url: 'https://github.com/ostris/ai-toolkit' },
     ],
     p1Role:
-      'Builds the SigLIP cosine-similarity judge that scores how close the final mutated image still lands to the secret memory ("Neural Telepathy Index: 0–100%").',
+      'Build the funny "Mind-Reader Score (0–100%)" reveal at the end that guesses how close the final picture stayed to your secret memory.',
     p2Role:
-      'Sahil assembles the ComfyUI / StreamDiffusion relay graph accepting text conditioning + blind Canny doodle inputs.',
-    chaosMode:
-      'Train a 20-minute micro-LoRA on 10 goofy couple photos via ostris/ai-toolkit (github.com/ostris/ai-toolkit) so every hallucinated dream sneaks one of you in.',
-    outputArtifact:
-      'Blind turn-based diffusion telephone game with automated SigLIP telepathy scorecards.',
+      'Set up the turn-based drawing and image generator screen that hides every previous text clue.',
+    funTwist:
+      'Train a mini custom photo filter in 20 minutes with AI Toolkit so every hallucinated scene sneaks one of your faces or an Arc Reactor into the background.',
     energyPower: 25,
   },
   {
     id: 'ai-mk-13-sonic-forge',
     code: 'MK-XIII',
-    title: 'SONIC-FORGE: Stem-Split AI Voice Duet & Call Foley Synth',
-    hook: 'Isolate vocals from an unhinged 2000s guilty-pleasure track with Demucs, swap in RVC voice-converted singing, and synthesize custom Stark workshop background ambiance.',
-    category: 'Audio / Music',
-    timeEstimate: '2.5–3 hr date sprint',
+    title: 'AI Voice-Swap Karaoke Duet',
+    hook: 'Pull the vocals cleanly out of a guilty-pleasure banger, swap the original singer with AI versions of your own voices, and remix the track together. You can also generate cozy or weird custom background loops — like rain on Tony Stark’s workshop window.',
+    category: 'Music / Audio',
+    timeEstimate: '2.5–3 hr sprint',
     difficulty: 'Weekend Hack',
     stack: [
       { name: 'Demucs', url: 'https://github.com/facebookresearch/demucs' },
       { name: 'RVC WebUI', url: 'https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI' },
       { name: 'AudioCraft', url: 'https://github.com/facebookresearch/audiocraft' },
       { name: 'Stable Audio Open', url: 'https://huggingface.co/stabilityai/stable-audio-open-1.0' },
-      { name: 'Fish Speech', url: 'https://github.com/fishaudio/fish-speech' },
       { name: 'Tone.js', url: 'https://github.com/Tonejs/Tone.js' },
+      { name: 'Fish Speech', url: 'https://github.com/fishaudio/fish-speech' },
     ],
     p1Role:
-      'Processes vocal stems through RVC voice conversion, balances EQ/reverb in a custom Tone.js browser mixer, and premieres the cursed duet live.',
+      'Swap your voices onto the vocal tracks with RVC and mix the levels in a simple Tone.js browser deck for a live premiere.',
     p2Role:
-      'Sahil runs Demucs (htdemucs) stem separation and generates Malibu workshop rain + 8-bit synth hum beds in AudioCraft / Stable Audio Open.',
-    chaosMode:
-      'Inject a dramatic spoken-word bridge generated with Fish Speech (github.com/fishaudio/fish-speech) using [whisper] and [laughing] tags mid-chorus.',
-    outputArtifact:
-      'A playable cursed couple duet MP3 + bespoke ambient focus soundscape loop for future calls.',
+      'Split your chosen songs into clean vocal and instrumental tracks with Demucs and create two custom ambient background loops.',
+    funTwist:
+      'Drop a dramatic fake spoken-word bridge right in the middle of the song using Fish Speech with whispers and laughs.',
     energyPower: 25,
   },
   {
     id: 'ai-mk-14-constellation',
     code: 'MK-XIV',
-    title: 'CONSTELLATION: 3D Semantic Memory Star-Map',
-    hook: 'Embed 200+ chaotic shared screenshots, weird photos, and inside-joke quotes with CLIP + UMAP into a flyable Three.js Stark Hologram Nebula.',
-    category: '3D / Embeddings',
-    timeEstimate: '2.5–3 hr date sprint',
+    title: '3D Memory Star-Map',
+    hook: 'Gather 200+ goofy camera-roll photos, weird chat screenshots, and inside jokes, and let AI sort them by vibe into a glowing 3D star-map you can fly through together. Similar memories group into clusters — like "2 AM Brainrot" or "Chaotic Travel" — that you name together.',
+    category: '3D / Memories',
+    timeEstimate: '2.5–3 hr sprint',
     difficulty: 'Weekend Hack',
     stack: [
       { name: 'OpenAI CLIP', url: 'https://github.com/openai/CLIP' },
@@ -146,38 +134,34 @@ export const NICHE_AI_PROJECTS: NicheAiProject[] = [
       { name: 'Transformers.js', url: 'https://github.com/huggingface/transformers.js' },
     ],
     p1Role:
-      'Builds the Three.js star-map HUD with glowing Arc Reactor cyan nodes, hover thumbnails, custom nebula labels, and a "Warp Tour" orbit mode.',
+      'Style the flyable Three.js galaxy with cyan reactor stars, hover photo pop-ups, and custom cluster names.',
     p2Role:
-      'Sahil writes the Python CLIP + UMAP(n_components=3, metric="cosine") projection script exporting clean 3D coordinates + memory metadata JSON.',
-    chaosMode:
-      'Add live in-browser semantic search via Transformers.js — type "cursed airport coffee" and watch cyan lasers link the top-5 closest memory stars.',
-    outputArtifact:
-      'An interactive 3D galaxy clustering your funniest shared eras ("Brainrot Cluster", "Food Crimes", "Peak Romance Core").',
+      'Run the quick starter script that groups your shared folder of photos and favorite text quotes into 3D star spots by theme.',
+    funTwist:
+      'Add a search box right in the galaxy so typing "cursed airport coffee" shoots a glowing cyan beam to the matching memories.',
     energyPower: 25,
   },
   {
     id: 'ai-mk-15-puppet-hud',
     code: 'MK-XV',
-    title: 'PUPPET-HUD: Live Portrait Hologram & Dramatic Translator',
-    hook: 'Puppet a Baroque painting of Sahil or a pixel Iron Man bust with your real webcam blinks & lip-sync while live STT translates small talk into dramatic Stark telemetry.',
-    category: 'Video / Live Call',
-    timeEstimate: '2 hr date sprint',
+    title: 'Live Portrait Mask & Dramatic Captions',
+    hook: 'Swap normal video call boxes for an animated Renaissance painting of Sahil, a pixel Iron Man helmet, or a grumpy cat that copies your exact blinks, tilts, and talking live. Meanwhile, automatic captions secretly rewrite everyday chatter into dramatic Stark mission logs.',
+    category: 'Video / Call Rig',
+    timeEstimate: '2 hr sprint',
     difficulty: 'Plug & Play',
     stack: [
       { name: 'LivePortrait', url: 'https://github.com/KwaiVGI/LivePortrait' },
       { name: 'Transformers.js', url: 'https://github.com/huggingface/transformers.js' },
       { name: 'whisper.cpp', url: 'https://github.com/ggml-org/whisper.cpp' },
-      { name: 'FastRTC', url: 'https://github.com/gradio-app/fastrtc' },
       { name: 'Gradio', url: 'https://github.com/gradio-app/gradio' },
+      { name: 'FastRTC', url: 'https://github.com/gradio-app/fastrtc' },
     ],
     p1Role:
-      'Wires live Whisper transcription + a Stark Telemetry Translator converting "hungry" or "miss you" into "PALLADIUM RESERVES CRITICAL" subtitles.',
+      'Wire the live caption filter that turns mundane phrases like "I’m hungry" or "miss you" into "CORE FUEL DEPLETED" and "SIGNAL DESYNC DETECTED."',
     p2Role:
-      'Sahil stands up the LivePortrait + FastRTC webcam driver loaded with 4 cursed portraits (medieval knight, retro pixel helmet, dramatic cat, baby photos).',
-    chaosMode:
-      'Identity Inversion Protocol: puppet EACH OTHER’S faces via LivePortrait while speaking through each other’s cloned Chatterbox/Kokoro voices for 15 minutes.',
-    outputArtifact:
-      'A playable hologram puppet call rig with real-time melodramatic Stark Mission Transcript captions.',
+      'Hook up your webcam to LivePortrait and load four ridiculous character portraits you can hot-swap mid-call.',
+    funTwist:
+      'Try the Identity Swap: wear each other’s animated portraits on video while using each other’s cloned AI voices for 15 minutes straight.',
     energyPower: 20,
   },
 ];

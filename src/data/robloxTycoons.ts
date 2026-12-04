@@ -8,15 +8,15 @@ export const ROBLOX_TYCOONS: RobloxTycoon[] = [
     title: 'Wizard Tycoon - 2 Player',
     creator: 'TheFermiParadox',
     robloxUrl: 'https://www.roblox.com/games/281489669/Wizard-Tycoon-2-Player',
-    statsLabel: '702.8M+ visits · ~445,900+ likes (~87.48% positive)',
+    statsLabel: '702.8M+ visits · ~445,900+ likes (~87.5% positive)',
     whyTwoPlayerGreat:
-      'The undisputed gold standard of 2-player cooperative Roblox tycoons. It splits your joint wizard tower into asymmetric Owner and Worker upgrade tracks — if one partner slacks, the whole fortress stalls. Unlocking the 2nd floor brings flying brooms, elemental staves, forcefields, and absurd growth/shrink/gravity potions.',
+      'Splits your joint tower into true Owner and Worker upgrade lanes so neither partner can advance without the other. Unlocking 2nd-floor flying brooms, spell staves, spawn shields, and goofy shrink/gravity potions turns base building into chaotic aerial wizard raids.',
     p1Role:
-      'The Owner / Architect — manages structural walls, 2nd-floor expansions, spawn forcefields, and perimeter defense.',
+      'The Owner — builds walls, upper floors, forcefields, and base defense.',
     p2Role:
-      'Sahil (The Worker / Arcanist) — scales dropper economy, cash flow, offensive spell staves, potions, and flying broom tiers.',
+      'Sahil (The Worker) — scales droppers, wands, weird potions, and flying brooms.',
     banterRule:
-      'Shrink/Gravity Tax + Broom Air-Support: Test every chaotic potion on each other first, then launch synchronized flying-broom air raids over rival walls while humming dramatic superhero music.',
+      'Test every shrink, growth, and gravity potion on each other first, then launch synchronized broom air-raids over rival towers.',
     chaosRating: 5,
     energyPower: 30,
   },
@@ -28,15 +28,15 @@ export const ROBLOX_TYCOONS: RobloxTycoon[] = [
     creator: 'Unify.',
     robloxUrl:
       'https://www.roblox.com/games/2315044847/2-Player-Superhero-Tycoon',
-    statsLabel: '49M+ visits · ~31,300+ likes (~74%–76% positive)',
+    statsLabel: '49M+ visits · ~31,300+ likes (~75% positive)',
     whyTwoPlayerGreat:
-      'A direct thematic bullseye for "Proof Sahil Has a Heart": claim an Iron Man superhero base together, share dropper progression, unlock Iron Man armor morphs, repulsor gauntlets, laser beams, and flight gear, and team up to farm map bosses for diamonds.',
+      'Right on theme for "Proof Sahil Has a Heart": team up on an Iron Man base to unlock custom armor morphs, repulsor gauntlets, laser beams, and flight while hunting map bosses for diamonds.',
     p1Role:
-      'Tony Stark / Tech Lead — claims Iron Man armor & repulsor upgrades, manages laser-door defenses, and leads boss hunts.',
+      'Tony Stark — claims Iron Man armor morphs, laser defenses, and boss hunts.',
     p2Role:
-      'Sahil (Stark CFO / Backup Hero) — fuels core reactor droppers, floor expansions, and backup hero gear during raids.',
+      'Sahil (Stark CFO) — scales reactor droppers, floor expansions, and backup repulsors.',
     banterRule:
-      '"Proof You Have a Heart" Suit-Up: Both partners must unlock full armor morphs and pose inside the base before fighting any boss; if knocked out, shout "J.A.R.V.I.S., DEPLOY BACKUP!".',
+      'Both partners must suit up and pose before fighting any boss, and shout "J.A.R.V.I.S., DEPLOY BACKUP!" if someone goes down.',
     chaosRating: 4,
     energyPower: 25,
   },
@@ -48,15 +48,15 @@ export const ROBLOX_TYCOONS: RobloxTycoon[] = [
     creator: 'Yvu Productions',
     robloxUrl:
       'https://www.roblox.com/games/116682722075937/2-Player-Battle-Tycoon',
-    statsLabel: '62M+ visits · ~167K+ likes (~95% positive of ~176K votes)',
+    statsLabel: '62M+ visits · ~167K+ likes (~95% positive)',
     whyTwoPlayerGreat:
-      'Features a crucial underground control flag giving a permanent +30% income boost. That forces genuine two-person tactics: one partner must venture out to capture and defend the underground flag while the other holds down the base economy.',
+      'Combines shared dropper economy with an underground control flag worth a permanent +30% cash boost — forcing one partner out into danger while the other holds down the base.',
     p1Role:
-      'Tunnel Vanguard — rushes early weapon unlocks and dives underground to contest the +30% control flag.',
+      'Tunnel Vanguard — grabs early weapons to seize and guard the +30% underground flag.',
     p2Role:
-      'Sahil (Quartermaster) — stays at base optimizing droppers, defensive gates/turrets, and rushing upgrades from boosted income.',
+      'Sahil (Quartermaster) — upgrades droppers, gates, and turrets back at base.',
     banterRule:
-      'The +30% Flag Oath: Whenever your duo loses the underground flag, Vanguard and Quartermaster must immediately swap jobs.',
+      'Lose the underground flag and you immediately swap roles — buying a flashy gun before the next dropper owes a dramatic salute.',
     chaosRating: 4,
     energyPower: 20,
   },
@@ -68,15 +68,15 @@ export const ROBLOX_TYCOONS: RobloxTycoon[] = [
     creator: 'Blackbox Tycoons',
     robloxUrl:
       'https://www.roblox.com/games/125496078313264/2-PLAYER-Evolution-Tycoon',
-    statsLabel: '33.3M+ visits · ~50.9K likes (~92.4% positive; saves + rebirths)',
+    statsLabel: '33.3M+ visits · ~50.9K likes (~92.4% positive; rebirths/saves)',
     whyTwoPlayerGreat:
-      'Pure comedic escalation from the Caveman Era through history into sci-fi space/alien tech — unlocking swords, magic, King of the Hill, and base-wiping nukes, while map trees drop rare Dragon Fruits mixed with disguised bombs.',
+      'Evolve a shared base from Caveman times all the way to Aliens and Nukes while map trees drop rare Dragon Fruits mixed with disguised bombs that blow up greedy scavengers.',
     p1Role:
-      'Forager & Raid Captain — races for exotic tree fruit drops (dodging fake-fruit bombs!) and contests King of the Hill.',
+      'Forager & Raider — hunts shaking fruit trees (dodging bomb traps!) and holds King of the Hill.',
     p2Role:
-      'Sahil (Era Architect) — drives dropper evolution tiers, base shields, alien tech unlocks, and rebirth timing.',
+      'Sahil (Era Architect) — drives tech eras, base shields, alien gear, and rebirths.',
     banterRule:
-      'Bomb-Fruit Roulette + Joint Nuke Keys: Getting blown up by a disguised bomb costs -1 dignity point, and launching a nuke requires a synchronized 3-2-1 voice countdown.',
+      'Race blindly for every mystery fruit drop (getting blown up costs -1 dignity point) and do a joint 3-2-1 countdown before nuking.',
     chaosRating: 5,
     energyPower: 25,
   },
@@ -90,13 +90,13 @@ export const ROBLOX_TYCOONS: RobloxTycoon[] = [
       'https://www.roblox.com/games/75315118570757/2-Player-Garden-Tycoon',
     statsLabel: '7.07M+ visits · ~21,290+ likes (~96.7% positive — top ratio!)',
     whyTwoPlayerGreat:
-      'Highest positive approval ratio on the roster when you want zero PvP griefers interrupting a call. Features offline growth mechanics so your shared long-distance garden literally keeps growing between dates.',
+      'Zero PvP griefers — just colorful co-op gardening with offline growth so your shared plants literally keep growing between long-distance calls.',
     p1Role:
-      'Head Botanist — designs plot layouts, rare fruit expansion rows, and decorative paths.',
+      'Head Botanist — plans garden plots, paths, and rare fruit rows.',
     p2Role:
-      'Sahil (Harvest & Logistics Lead) — optimizes harvesting cycles, watering upgrades, and expansion cash flow.',
+      'Sahil (Harvest Lead) — handles harvesting runs, watering, and expansion upgrades.',
     banterRule:
-      'The "Growing While Apart" Check-In: Hop back in together at the start of your next call to inspect what grew offline, and name garden rows after inside jokes.',
+      'Plant a fresh wave at the end of a call, then start your next call by checking in together to see what grew while apart.',
     chaosRating: 2,
     energyPower: 15,
   },
